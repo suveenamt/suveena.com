@@ -21,4 +21,4 @@ The typeface is Rethink Sans, under the SIL Open Font License (`fonts/OFL.txt`).
 
 Stand-in photos, all under the Unsplash License: laptop by Andrey Matveev, tomato by Aleksander Joachimiak, plant by Kelsey Brown, mugs by Peaky Frames, books by Edo.
 
-The notepaper and envelope pictures were supplied by Suveena.
+The stacked tomatoes, notepaper and envelope pictures were supplied by Suveena.

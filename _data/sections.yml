@@ -13,16 +13,16 @@
 - key: cookbook-club
   name: cookbook club
   color: "#a9d8ff"
-  image: /img/tomato.webp
-  width: 384
-  height: 269
-  small: 200px
-  big: 300px
-  phone: 104px
+  image: /img/tomatoes.webp
+  width: 607
+  height: 743
+  small: 196px
+  big: 240px
+  phone: 88px
 
 - key: right-now
   name: right now
-  color: "#3dbe73"
+  color: "#b5f0b0"
   image: /img/note.webp
   width: 739
   height: 840
