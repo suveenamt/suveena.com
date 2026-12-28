@@ -23,8 +23,8 @@
   big: 240px
   phone: 88px
 
-- key: brain-dump
-  name: brain dump
+- key: journal
+  name: journal
   color: "#b5f0b0"
   page: "#e0f6dc"
   image: /img/note.webp

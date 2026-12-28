@@ -8,7 +8,7 @@ defaults:
     values: { section: cookbook-club }
   - scope: { path: about-me }
     values: { section: about-me }
-  - scope: { path: brain-dump }
-    values: { section: brain-dump }
+  - scope: { path: journal }
+    values: { section: journal }
   - scope: { path: "", type: posts }
     values: { layout: entry }

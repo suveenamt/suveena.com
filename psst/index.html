@@ -1,0 +1,26 @@
+---
+layout: default
+title: psst
+color: "#ffedc2"
+hidden: true
+---
+<style>:root { --c: #ffedc2; }</style>
+<div class="ground"></div>
+<header class="bar"><a href="/">suveena</a></header>
+<main class="section">
+  <div id="door">
+    <h1>psst…</h1>
+    <div class="door">
+      <img src="/img/envelope.webp" width="665" height="840" alt="">
+      <form id="unlock">
+        <label for="password">What’s the password?</label>
+        <input id="password" type="password" autocomplete="current-password" autocapitalize="none" required>
+        <button>Open</button>
+        <p id="unlock-note" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <div id="inside" hidden></div>
+</main>
+<script id="locked" type="application/json">{"salt": "R3KIM3PmlJXkZUOYv497Xw==", "rounds": 600000, "key": {"iv": "SuPnTOIyGjun3sJn", "data": "eteTl0SYq50gHrkYJnxWhBOoJaltczdJFTGfABYNdc73Uw4V1Zd/XX6+LQIkoD5n"}, "page": {"iv": "ciZ/v4KK8z5+q9qz", "data": "4QZMWN/v2FiqBPYMWMiq6xGzLnredahQ+D4/obwnDBc3MxldOHlzmEb0FFVSYFwRhomTO/sHZzjknrhkdClrndzErHyTlmHST5jhEpT6YDhoCbNF2+64dciM387eGUtVlYX3h3ghvNGYIIie1RE7NB+Bq8FPYnRl0VjDWbSb3HWZQjpLeGJjuhoWjXWVMOK1cM1C1Gc2p9Wpqng80CsxwD9r2xx1z1PsIcMBYuZVp1FQSc5Yl7zeiibOxSjSlFwsBNB6ywN+F1o9MsNcRiCrSC3V0j8QgdtpQat/pnMUJzfMbBSHv1cF00xW1e1HRshGThDfX3lbUUPEQFjiWvtTkPq05Uj/0Kd+3/2bJVBlkThuxe9msrblIA9XQxOT+o1jdvYZGCD37GmIcx59Q6EceigX60VHN9hWxHkea09thLOryaR3Aj7fTyoPsmj9Ua6gS2abiD/aU/AkPW8EmDrKVNK/v0aBnw7cN6N8TUd624a8V9xcEaxQmSRbwur6KeLdBBWhNEvZXDDNDbbO/G3q28W0VubpGQgFYAzdr+yaf6VFjQdxDnArtOfz9tGlgD+mxqeuYclRIZGC9G/cHDL7Wor3h5CxeGOiRcU1PePI6JGmGuUDz9jYg1rqZ0iE6KvxV5GQtiBPdY2qnLEKBvKhR+6IiMytGAjB/id8yY4H58iw0Qnu+nKYP2qptorrF5fuUwGw"}}</script>
+<script src="/unlock.js"></script>

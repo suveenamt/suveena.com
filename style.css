@@ -218,6 +218,7 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
 
 .plan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; padding-top: 48px; }
 .plan section { min-height: 220px; padding: 26px 28px 30px; border-radius: 36px; background: var(--c); }
+.plan .wide { grid-column: 1 / -1; }
 .plan h2 { margin: 0 0 10px; font-weight: 800; font-size: 34px; line-height: 1.05; letter-spacing: -.045em; }
 .plan p, .plan ul { margin: 0; }
 .plan ul { padding-left: 1.1em; }

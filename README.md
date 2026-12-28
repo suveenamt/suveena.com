@@ -4,7 +4,7 @@ A small Jekyll site. GitHub Pages builds it by itself, so there is nothing to in
 
 ## Add an entry
 
-1. Copy `_drafts/example-entry.md` into the `_posts` folder of its section: `cookbook-club/_posts/`, `about-me/_posts/` or `brain-dump/_posts/`.
+1. Copy `_drafts/example-entry.md` into the `_posts` folder of its section: `cookbook-club/_posts/`, `about-me/_posts/` or `journal/_posts/`.
 2. Name it with the date and a short title, like `2027-01-15-title-of-the-entry.md`.
 3. Write in Markdown and push. Entries dated in the future wait until a push after that date.
 
