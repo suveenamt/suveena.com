@@ -13,7 +13,7 @@ A small Jekyll site. GitHub Pages builds it by itself, so there is nothing to in
 - `_data/sections.yml` holds the panels that have entries: their name, color, object and order.
 - `index.html` holds the home page, including the "write to me" panel.
 - `_layouts/` holds the section and entry pages, and `style.css` the look.
-- `img/` holds the cut-out objects, as WebP with a transparent background. The laptop and books are saved for later panels.
+- `img/` holds the cut-out objects, as WebP with a transparent background. The laptop, books, plant and mugs are saved for later. `about-me.webp` is a placeholder until there is a photo.
 
 ## Credits
 

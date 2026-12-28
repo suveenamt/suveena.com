@@ -1,5 +1,15 @@
 # The panels on the home page, in order. Each one has a page of entries.
 # small, big and phone are the widths of the object on the home page.
+- key: about-me
+  name: about me
+  color: "#ff5fae"
+  image: /img/about-me.webp
+  width: 482
+  height: 842
+  small: 172px
+  big: 200px
+  phone: 72px
+
 - key: cookbook-club
   name: cookbook club
   color: "#a9d8ff"
@@ -10,22 +20,12 @@
   big: 300px
   phone: 104px
 
-- key: about-me
-  name: about me
-  color: "#ff5fae"
-  image: /img/plant.webp
-  width: 677
-  height: 799
-  small: 206px
-  big: 270px
-  phone: 82px
-
 - key: right-now
   name: right now
   color: "#3dbe73"
-  image: /img/mugs.webp
-  width: 423
-  height: 529
-  small: 158px
-  big: 210px
-  phone: 72px
+  image: /img/notepaper.webp
+  width: 552
+  height: 640
+  small: 204px
+  big: 250px
+  phone: 98px
