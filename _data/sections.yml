@@ -23,8 +23,8 @@
   big: 240px
   phone: 88px
 
-- key: right-now
-  name: right now
+- key: brain-dump
+  name: brain dump
   color: "#b5f0b0"
   page: "#e0f6dc"
   image: /img/note.webp

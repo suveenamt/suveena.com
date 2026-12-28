@@ -205,6 +205,24 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
 .words h2 { margin: 1.6em 0 .4em; font-size: 1.5em; line-height: 1.12; letter-spacing: -.035em; }
 .words img { display: block; max-width: 100%; height: auto; border-radius: 28px; }
 
+/* The locked page */
+
+.door { display: flex; align-items: center; gap: 56px; padding-top: 40px; }
+.door img { width: min(300px, 38vw); height: auto; }
+.door form { flex: 0 1 420px; }
+.door label { display: block; margin-bottom: 12px; font-weight: 700; font-size: 30px; line-height: 1.15; letter-spacing: -.03em; }
+.door input, .door button { font: inherit; color: inherit; border: 3px solid var(--ink); border-radius: 18px; padding: 12px 18px; }
+.door input { width: 100%; background: #fff; }
+.door button { margin-top: 12px; padding: 12px 28px; background: var(--ink); color: #fff; font-weight: 700; cursor: pointer; }
+.door p { min-height: 1.4em; margin: 14px 0 0; }
+
+.plan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; padding-top: 48px; }
+.plan section { min-height: 220px; padding: 26px 28px 30px; border-radius: 36px; background: var(--c); }
+.plan h2 { margin: 0 0 10px; font-weight: 800; font-size: 34px; line-height: 1.05; letter-spacing: -.045em; }
+.plan p, .plan ul { margin: 0; }
+.plan ul { padding-left: 1.1em; }
+.section h1:focus { outline: none; }
+
 /* Opening a section grows its panel into the page, where the browser can do it */
 
 .panel, .ground { view-transition-name: var(--panel, none); }
@@ -257,6 +275,9 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
   .empty { font-size: 24px; }
   .opening, .words { padding-left: 18px; padding-right: 18px; }
   .opening time { font-size: 21px; }
+  .door { flex-direction: column; align-items: flex-start; gap: 28px; }
+  .door img { width: 150px; }
+  .door form { flex: none; width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
