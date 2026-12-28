@@ -1,74 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>suveena</title>
-<meta name="description" content="Engineer, home cook and collector of hobbies.">
-<meta name="theme-color" content="#fff3f8">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+---
+layout: default
+---
 <div class="wrap">
-  <p class="intro">Engineer, home cook and collector of hobbies. Everything here opens.</p>
   <h1>suveena</h1>
   <main>
-    <section class="panel" id="work" style="--c: #ffc53d; --small: 126px; --big: 300px; --phone: 176px">
-      <h2><button type="button" aria-expanded="false" aria-controls="work-text">
-        <img src="img/laptop.webp" width="752" height="315" alt="">
-        <span>work</span>
-      </button></h2>
-      <div class="say" id="work-text"><div>
-        <p>I’m a software engineer. [WHAT YOU BUILD, IN ONE SENTENCE]</p>
-        <p>[LINKS TO TWO OR THREE PROJECTS]</p>
-      </div></div>
-    </section>
-
-    <section class="panel open" id="cookbook-club" style="--c: #a9d8ff; --small: 118px; --big: 190px; --phone: 104px">
-      <h2><button type="button" aria-expanded="true" aria-controls="cookbook-club-text">
-        <img src="img/tomato.webp" width="384" height="269" alt="">
-        <span>cookbook club</span>
-      </button></h2>
-      <div class="say" id="cookbook-club-text"><div>
-        <p>Week one was shake and bake chicken with hot honey tomatoes. I swapped the chives for basil, and I’d make it again.</p>
-      </div></div>
-    </section>
-
-    <section class="panel" id="about-me" style="--c: #ff5fae; --small: 140px; --big: 196px; --phone: 82px">
-      <h2><button type="button" aria-expanded="false" aria-controls="about-me-text">
-        <img src="img/plant.webp" width="677" height="799" alt="">
-        <span>about me</span>
-      </button></h2>
-      <div class="say" id="about-me-text"><div>
-        <p>[WHERE YOU LIVE, WHAT YOU LOVE, AND A FACT PEOPLE REMEMBER]</p>
-      </div></div>
-    </section>
-
-    <section class="panel" id="right-now" style="--c: #3dbe73; --small: 112px; --big: 150px; --phone: 72px">
-      <h2><button type="button" aria-expanded="false" aria-controls="right-now-text">
-        <img src="img/mugs.webp" width="423" height="529" alt="">
-        <span>right now</span>
-      </button></h2>
-      <div class="say" id="right-now-text"><div>
-        <p>[WHAT YOU’RE UP TO THIS MONTH, IN TWO SENTENCES]</p>
-      </div></div>
-    </section>
-
-    <section class="panel" id="reading" style="--c: #d9c2ff; --small: 112px; --big: 180px; --phone: 82px">
-      <h2><button type="button" aria-expanded="false" aria-controls="reading-text">
-        <img src="img/books.webp" width="524" height="572" alt="">
-        <span>reading</span>
-      </button></h2>
-      <div class="say" id="reading-text"><div>
-        <p>[WHAT YOU’RE READING, AND THE LAST BOOK YOU PRESSED ON A FRIEND]</p>
-      </div></div>
-    </section>
-
-    <section class="panel" id="write-to-me" style="--c: #ff8547; --small: 118px; --big: 190px; --phone: 108px">
+    {% for section in site.data.sections %}<a class="panel" href="/{{ section.key }}/" style="--c: {{ section.color }}; --small: {{ section.small }}; --big: {{ section.big }}; --phone: {{ section.phone }}; --panel: {{ section.key }}; --object: {{ section.key }}-object">
+      <img class="object" src="{{ section.image }}" width="{{ section.width }}" height="{{ section.height }}" alt="">
+      <span>{{ section.name }}</span>
+    </a>
+    {% endfor %}<section class="panel" id="write-to-me" style="--c: #ffc53d; --small: 194px; --big: 270px; --phone: 108px">
       <h2><button type="button" aria-expanded="false" aria-controls="write-to-me-text">
-        <img src="img/envelope.webp" width="480" height="320" alt="">
+        <img src="/img/envelope.webp" width="480" height="320" alt="">
         <span>write to me</span>
       </button></h2>
       <div class="say" id="write-to-me-text"><div>
@@ -77,6 +19,4 @@
     </section>
   </main>
 </div>
-<script src="script.js"></script>
-</body>
-</html>
+<script src="/script.js"></script>

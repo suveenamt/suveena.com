@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign section = site.data.sections | where: "key", page.section | first %}{% assign entries = site.categories[page.section] %}<div class="ground"></div>
+<header class="bar"><a href="/">suveena</a></header>
+<main class="section">
+  <h1>{{ section.name }}</h1>
+  <div class="scatter">
+    {% for entry in entries %}{% assign picture = entry.object | default: entry.photo %}<a class="entry" href="{{ entry.url }}">
+      {% if picture %}<img{% unless entry.object %} class="photo"{% endunless %} src="{{ picture }}" alt="">
+      {% endif %}<span>{{ entry.title | escape }}</span>
+      <time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%B %-d, %Y' }}</time>
+    </a>
+    {% else %}<img class="object" src="{{ section.image }}" width="{{ section.width }}" height="{{ section.height }}" alt="">
+    <p class="empty">No entries yet.</p>
+    {% endfor %}
+  </div>
+</main>

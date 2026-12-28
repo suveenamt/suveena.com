@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<header class="bar"><a href="/">suveena</a><a href="/right-now/">right now</a></header>
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+  {{ content }}
+</article>
