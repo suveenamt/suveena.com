@@ -3,12 +3,12 @@
 - key: about-me
   name: about me
   color: "#ff5fae"
-  image: /img/plant.webp
-  width: 677
-  height: 799
-  small: 206px
-  big: 270px
-  phone: 82px
+  image: /img/about-me.webp
+  width: 853
+  height: 1096
+  small: 210px
+  big: 256px
+  phone: 100px
 
 - key: cookbook-club
   name: cookbook club
