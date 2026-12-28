@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title | escape }} | {% endif %}suveena</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
-<meta name="theme-color" content="{{ section.color | default: '#fff3f8' }}">
+<meta name="theme-color" content="{{ section.page | default: '#fff3f8' }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body{% if section %} class="inside" style="--c: {{ section.color }}; --panel: {{ section.key }}; --object: {{ section.key }}-object"{% endif %}>
+<body{% if section %} class="inside" style="--c: {{ section.page }}; --panel: {{ section.key }}; --object: {{ section.key }}-object"{% endif %}>
 {{ content }}
 </body>
 </html>

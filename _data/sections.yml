@@ -1,8 +1,10 @@
 # The panels on the home page, in order. Each one has a page of entries.
 # small, big and phone are the widths of the object on the home page.
+# color is the panel on the home page; page is the softer background behind its entries.
 - key: about-me
   name: about me
   color: "#ff5fae"
+  page: "#ffd6e6"
   image: /img/about-me.webp
   width: 853
   height: 1096
@@ -13,6 +15,7 @@
 - key: cookbook-club
   name: cookbook club
   color: "#a9d8ff"
+  page: "#dceeff"
   image: /img/tomatoes.webp
   width: 607
   height: 743
@@ -23,6 +26,7 @@
 - key: right-now
   name: right now
   color: "#b5f0b0"
+  page: "#e0f6dc"
   image: /img/note.webp
   width: 739
   height: 840

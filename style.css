@@ -113,7 +113,7 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
 .say p { margin: 0; }
 .say a { font-weight: 700; }
 
-/* Section and entry pages, in the color of their panel */
+/* Section and entry pages, in a softer tint of their panel color */
 
 .inside { background: var(--c); }
 
