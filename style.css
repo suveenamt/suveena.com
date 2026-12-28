@@ -1,0 +1,165 @@
+@font-face {
+  font-family: "Rethink Sans";
+  src: url(fonts/rethink-sans.woff2) format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --ink: #141114;
+  --page: #fff3f8;
+  --name: min(28.2vw, 520px);
+  --ease: cubic-bezier(.2, .8, .3, 1);
+}
+
+* { box-sizing: border-box; min-width: 0; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 500 22px/1.36 "Rethink Sans", Arial, sans-serif;
+  letter-spacing: -.01em;
+}
+
+.wrap {
+  max-width: 1840px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.intro {
+  max-width: 17em;
+  margin: 0 8px;
+  font-size: 26px;
+  line-height: 1.25;
+  letter-spacing: -.02em;
+}
+
+h1 {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+  margin: 12px 0 -.36em -.02em;
+  font-weight: 800;
+  font-size: var(--name);
+  line-height: 1;
+  letter-spacing: -.045em;
+  white-space: nowrap;
+}
+
+/* Panels: six columns that widen when opened */
+
+main { flex: 1; display: flex; }
+
+.panel {
+  flex: 1 1 0;
+  min-height: 540px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 44px;
+  background: var(--c);
+  transition: flex-grow .45s var(--ease);
+}
+.panel.open { flex-grow: 2.7; }
+
+.panel h2 { margin: 0; font: inherit; }
+
+.panel button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  padding: 0 0 26px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 700 21px/1.1 "Rethink Sans", Arial, sans-serif;
+  letter-spacing: -.025em;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+}
+.panel button:focus-visible {
+  outline: 4px solid var(--ink);
+  outline-offset: -10px;
+  border-radius: 44px;
+}
+
+.panel img {
+  display: block;
+  width: var(--small);
+  max-width: calc(100% - 22px);
+  height: auto;
+  transform-origin: 50% 100%;
+  transition: width .45s var(--ease), transform .3s var(--ease);
+}
+.panel.open img { width: var(--big); }
+
+.say {
+  position: absolute;
+  z-index: 1;
+  top: calc(var(--name) * .2 + 40px);
+  left: 30px;
+  width: min(340px, calc(100% - 60px));
+  visibility: hidden;
+}
+.open .say { visibility: visible; }
+.say p { margin: 0 0 .7em; }
+.say a { color: inherit; font-weight: 700; text-underline-offset: .18em; }
+
+@media (hover: hover) {
+  .panel:not(.open) button:hover img { transform: translateY(-8px); }
+}
+
+/* Phones and small tablets: panels stack and unfold downwards */
+
+@media (max-width: 820px) {
+  :root { --name: 27.4vw; }
+  body { font-size: 20px; }
+  .wrap { padding: 16px 12px 12px; }
+  .intro { font-size: 21px; }
+  h1 { margin-top: 20px; }
+  main { flex-direction: column; }
+
+  .panel, .panel.open { flex: 1 0 auto; min-height: 0; border-radius: 32px; }
+  .panel:first-child { padding-top: calc(var(--name) * .2); }
+
+  .panel button {
+    position: static;
+    min-height: 116px;
+    padding: 14px 24px 14px 26px;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 28px;
+    letter-spacing: -.04em;
+    text-align: left;
+  }
+  .panel button:focus-visible { border-radius: 32px; }
+  .panel button span { padding-bottom: 6px; }
+
+  .panel img, .panel.open img { width: var(--phone); max-width: none; }
+
+  .say {
+    position: static;
+    width: auto;
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .35s var(--ease), visibility .35s;
+  }
+  .open .say { grid-template-rows: 1fr; }
+  .say > div { overflow: hidden; padding: 0 26px; }
+  .say > div::after { content: ""; display: block; height: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
