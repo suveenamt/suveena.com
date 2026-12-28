@@ -17,7 +17,7 @@ A small Jekyll site. GitHub Pages builds it by itself, so there is nothing to in
 
 ## Credits
 
-The typeface is Rethink Sans, under the SIL Open Font License (`fonts/OFL.txt`).
+Headlines and text are in Rethink Sans, and accents in Instrument Serif. Both are under the SIL Open Font License (`fonts/OFL.txt`, `fonts/OFL-instrument-serif.txt`).
 
 Stand-in photos, all under the Unsplash License: laptop by Andrey Matveev, tomato by Aleksander Joachimiak, plant by Kelsey Brown, mugs by Peaky Frames, books by Edo.
 
