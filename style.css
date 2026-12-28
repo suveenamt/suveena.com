@@ -7,8 +7,7 @@
 
 @font-face {
   font-family: "Instrument Serif";
-  src: url(fonts/instrument-serif-italic.woff2) format("woff2");
-  font-style: italic;
+  src: url(fonts/instrument-serif.woff2) format("woff2");
   font-weight: 400;
   font-display: swap;
 }
@@ -217,11 +216,11 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
 
 .panel span, .plan h2, .entry time, .opening time, .bar a + a {
   font-family: "Instrument Serif", Georgia, serif;
-  font-style: italic;
   font-weight: 400;
-  letter-spacing: -.01em;
+  letter-spacing: .004em;
+  -webkit-text-stroke: .034em currentColor; /* the typeface has no bold, so thicken it */
 }
-.panel span { font-size: 38px; line-height: 1; }
+.panel span { font-size: 40px; line-height: 1; }
 .entry time { font-size: 23px; }
 .opening time { font-size: 34px; }
 .bar a + a { font-size: 35px; line-height: 1; }
