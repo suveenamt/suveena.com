@@ -213,29 +213,25 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
 .words h2 { margin: 1.6em 0 .4em; font-size: 1.5em; line-height: 1.12; letter-spacing: -.035em; }
 .words img { display: block; max-width: 100%; height: auto; border-radius: 28px; }
 
-/* Accents: headlines stay in Rethink Sans, small details are in Instrument Serif */
+/* Accents: names and dates are in Instrument Serif. Headlines and sentences stay in Rethink Sans */
 
-.panel span, .say p, .empty, .entry time, .opening time, .bar a + a, .door label {
+.panel span, .plan h2, .entry time, .opening time, .bar a + a {
   font-family: "Instrument Serif", Georgia, serif;
   font-style: italic;
   font-weight: 400;
   letter-spacing: -.01em;
 }
 .panel span { font-size: 38px; line-height: 1; }
-.say p { font-size: 30px; line-height: 1.15; }
-.say a { font-weight: 400; }
-.empty { font-size: 40px; }
 .entry time { font-size: 23px; }
 .opening time { font-size: 34px; }
 .bar a + a { font-size: 35px; line-height: 1; }
-.door label { display: block; margin-bottom: 12px; }
 
 /* The locked page */
 
 .door { display: flex; align-items: center; gap: 56px; padding-top: 40px; }
 .door img { width: min(300px, 38vw); height: auto; }
 .door form { flex: 0 1 420px; }
-.door label { display: block; margin-bottom: 12px; }
+.door label { display: block; margin-bottom: 12px; font-weight: 700; font-size: 30px; line-height: 1.15; letter-spacing: -.03em; }
 .door input, .door button { font: inherit; color: inherit; border: 3px solid var(--ink); border-radius: 18px; padding: 12px 18px; }
 .door input { width: 100%; background: #fff; }
 .door button { margin-top: 12px; padding: 12px 28px; background: var(--ink); color: #fff; font-weight: 700; cursor: pointer; }
@@ -244,7 +240,7 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
 .plan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; padding-top: 48px; }
 .plan section { min-height: 220px; padding: 26px 28px 30px; border-radius: 36px; background: var(--c); }
 .plan .wide { grid-column: 1 / -1; }
-.plan h2 { margin: 0 0 10px; font-weight: 800; font-size: 34px; line-height: 1.05; letter-spacing: -.045em; }
+.plan h2 { margin: 0 0 12px; font-weight: 400; font-size: 46px; line-height: 1; }
 .plan p, .plan ul { margin: 0; }
 .plan ul { padding-left: 1.1em; }
 .section h1:focus { outline: none; }
@@ -298,7 +294,7 @@ a.panel:focus-visible, .panel button:focus-visible { outline-offset: -10px; bord
   .scatter { gap: 44px 22px; padding-top: 36px; }
   .entry { font-size: 21px; }
   .entry time { font-size: 20px; }
-  .empty { font-size: 32px; }
+  .empty { font-size: 24px; }
   .panel span { font-size: 40px; }
   .bar a + a { font-size: 30px; }
   .opening, .words { padding-left: 18px; padding-right: 18px; }
