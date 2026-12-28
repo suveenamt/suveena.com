@@ -23,9 +23,9 @@
 - key: right-now
   name: right now
   color: "#3dbe73"
-  image: /img/mugs.webp
-  width: 423
-  height: 529
-  small: 158px
-  big: 210px
-  phone: 72px
+  image: /img/note.webp
+  width: 739
+  height: 840
+  small: 212px
+  big: 262px
+  phone: 98px
